@@ -1,5 +1,8 @@
-DB_NAME="Tentrem"
-DB_USER="root"
-DB_PASSWORD=
-DB_HOST="127.0.0.1"
-DB_PORT=3309
+const path = require('path');
+
+module.exports = {
+  'config': path.resolve('config', 'config.js'),
+  'models-path': path.resolve('models'),
+  'seeders-path': path.resolve('seeders'),
+  'migrations-path': path.resolve('migrations')
+};
